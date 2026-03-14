@@ -1,0 +1,15 @@
+students = []
+
+n = int(input("Enter number of students: "))
+
+for i in range(n):
+    name = input("Enter student name: ")
+    row = int(input("Enter row position: "))
+    col = int(input("Enter column position: "))
+
+    position = (row, col)
+    students.append((name, position))
+
+print("\nStudent Positions:")
+for s in students:
+    print(s[0], "->", s[1])
